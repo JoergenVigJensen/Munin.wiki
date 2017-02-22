@@ -1,1 +1,1 @@
-Welcome to the Munin wiki!
+Munin er et lille system til lokalhostisk arkiv.
