@@ -7,9 +7,6 @@ http://plnkr.co/edit/ZrfDlSROZxKrOAiA0PXp?p=preview
 
 https://libraries.io/bower/angular-ui-bootstrap-datetimepicker
 
-http://embed.plnkr.co/4cpPQ1/
-
-https://libraries.io/bower/angular-ui-bootstrap-datetimepicker
 
 https://github.com/zhaber/angular-js-bootstrap-datetimepicker
 
