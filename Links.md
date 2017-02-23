@@ -11,3 +11,6 @@ https://libraries.io/bower/angular-ui-bootstrap-datetimepicker
 https://github.com/zhaber/angular-js-bootstrap-datetimepicker
 
 https://github.com/dalelotts/angular-bootstrap-datetimepicker
+
+ref til jquery
+http://tarruda.github.io/bootstrap-datetimepicker/
