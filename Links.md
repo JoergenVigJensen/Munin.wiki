@@ -7,3 +7,5 @@ http://stackoverflow.com/questions/14198822/angularjs-paging-orderby-only-affect
 http://plnkr.co/edit/ZrfDlSROZxKrOAiA0PXp?p=preview
 
 https://libraries.io/bower/angular-ui-bootstrap-datetimepicker
+
+http://embed.plnkr.co/4cpPQ1/
